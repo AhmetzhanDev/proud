@@ -1,0 +1,61 @@
+ahmetzhanamanzhol@MacBook-Air-5 driving-school-project-2 % rm -rf node_modules pnpm-lock.yaml
+find . -name node_modules -type d -prune -exec rm -rf {} +
+pnpm install
+pnpm --filter @workspace/driving-school run dev
+Scope: all 9 workspace projects
+artifacts/driving-school                 | [WARN] deprecated recharts@2.15.4
+Packages: +472
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 477, reused 382, downloaded 90, added 472, done
+node_modules/.pnpm/esbuild@0.27.3/node_modules/esbuild: Running postinstall script, done in 4.6s
+. preinstall$ sh -c 'rm -f package-lock.json yarn.lock; case "$npm_config_user_ag…
+└─ Done in 43ms
+
+dependencies:
++ @replit/connectors-sdk 0.4.1
+
+devDependencies:
++ prettier 3.9.4 (3.9.5 is available)
++ typescript 5.9.3 (7.0.2 is available)
+
+Done in 49.7s using pnpm v11.11.0
+$ vite --config vite.config.ts --host 0.0.0.0
+/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js:121
+                throw new Error(
+                      ^
+
+Error: Cannot find module @rollup/rollup-darwin-arm64. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at requireWithFriendlyError (/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js:121:9)
+    at Object.<anonymous> (/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js:130:76)
+    at Module._compile (node:internal/modules/cjs/loader:1738:14)
+    at Object..js (node:internal/modules/cjs/loader:1871:10)
+    at Module.load (node:internal/modules/cjs/loader:1470:32)
+    at Module._load (node:internal/modules/cjs/loader:1290:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:238:24)
+    at cjsLoader (node:internal/modules/esm/translators:317:5)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:209:7) {
+  [cause]: Error: Cannot find module '@rollup/rollup-darwin-arm64'
+  Require stack:
+  - /Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1410:15)
+      at defaultResolveImpl (node:internal/modules/cjs/loader:1051:19)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1056:22)
+      at Module._load (node:internal/modules/cjs/loader:1219:37)
+      at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:238:24)
+      at Module.require (node:internal/modules/cjs/loader:1493:12)
+      at require (node:internal/modules/helpers:152:16)
+      at requireWithFriendlyError (/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js:103:10)
+      at Object.<anonymous> (/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js:130:76) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [
+      '/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/node_modules/.pnpm/rollup@4.62.2/node_modules/rollup/dist/native.js'
+    ]
+  }
+}
+
+Node.js v24.5.0
+/Users/ahmetzhanamanzhol/Downloads/driving-school-project-2/artifacts/driving-school:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @workspace/driving-school@0.0.0 dev: `vite --config vite.config.ts --host 0.0.0.0`
+Exit status 1

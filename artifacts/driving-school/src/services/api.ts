@@ -4,9 +4,16 @@
 // Key:      VITE_CRM_API_KEY  (set as Replit secret)
 // ============================================================
 
-const CRM_API_URL = import.meta.env.VITE_CRM_API_URL ?? null;
-const CRM_API_KEY = import.meta.env.VITE_CRM_API_KEY ?? null;
-const CRM_CERT_DATE_URL = import.meta.env.VITE_CRM_CERT_DATE_URL ?? null;
+function cleanEnv(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  // Headers must be ISO-8859-1; strip accidental non-ASCII (e.g. Cyrillic "р")
+  const cleaned = value.trim().replace(/[^\x20-\x7E]/g, "");
+  return cleaned.length > 0 ? cleaned : null;
+}
+
+const CRM_API_URL = cleanEnv(import.meta.env.VITE_CRM_API_URL);
+const CRM_API_KEY = cleanEnv(import.meta.env.VITE_CRM_API_KEY);
+const CRM_CERT_DATE_URL = cleanEnv(import.meta.env.VITE_CRM_CERT_DATE_URL);
 
 export interface StudentInfo {
   iin: string;

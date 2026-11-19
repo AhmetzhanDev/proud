@@ -41,6 +41,7 @@ testem.log
 .env
 .env.*
 !.env.example
+данныеpp
 
 # System Files
 .DS_Store

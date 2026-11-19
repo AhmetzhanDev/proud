@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/external/:path*",
+      "destination": "https://api.propdd.kz/api/external/:path*"
+    }
+  ]
+}

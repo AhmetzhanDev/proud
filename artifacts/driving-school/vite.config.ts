@@ -72,10 +72,24 @@ export default defineConfig({
     fs: {
       strict: true,
     },
+    proxy: {
+      '/api/external': {
+        target: 'https://api.propdd.kz',
+        changeOrigin: true,
+        secure: true,
+      },
+    },
   },
   preview: {
     port,
     host: '0.0.0.0',
     allowedHosts: true,
+    proxy: {
+      '/api/external': {
+        target: 'https://api.propdd.kz',
+        changeOrigin: true,
+        secure: true,
+      },
+    },
   },
 });
